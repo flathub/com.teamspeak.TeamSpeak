@@ -38,9 +38,9 @@ modules:
         only-arches:
           - x86_64
         filename: teamspeak-client.tar.xz
-        url: https://files.teamspeak-services.com/pre_releases/client/6.0.0-beta5.2/teamspeak-client.tar.xz
-        sha256: 42cc46c631fc2baa686762fdc9e8b1597f7746fa4a4b0475e1b8332c8c57dd2f
-        size: 168300528
+        url: https://files.teamspeak-services.com/pre_releases/client/6.0.0-beta5.3/teamspeak-client.tar.xz
+        sha256: 86e4a33def2cb9229b86fbda34bb1129855fbbbe9870cea821419914bf378d35
+        size: 168322484
         x-checker-data:
           type: html
           url: https://teamspeak.com/en/downloads/
